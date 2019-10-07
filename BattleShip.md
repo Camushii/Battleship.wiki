@@ -1,8 +1,6 @@
 ![This is an image of Battleship](https://ubistatic19-a.akamaihd.net/ubicomstatic/en-us/global/search-thumbnail/battleship-ubicom-search-thumbnail_mobile_259475.jpg)
-## 1.  Need to find and list functional issues. What works the way it
-should and what does not? Put on wiki.
-## 2.   Need a list of all the files, and description of what each file is
-## for. Decide where this is stored. Put in wiki.
+## 1.  Need to find and list functional issues. What works the way it should and what does not? 
+## 2.   Need a list of all the files, and description of what each file is for. Decide where this is stored.
 * Battleship.sln
 * src/DeploymentController.cs
 * src/DiscoveryController.cs

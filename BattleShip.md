@@ -1,10 +1,10 @@
 ![This is an image of Battleship](https://ubistatic19-a.akamaihd.net/ubicomstatic/en-us/global/search-thumbnail/battleship-ubicom-search-thumbnail_mobile_259475.jpg)
 ## 1.  Need to find and list functional issues. What works the way it should and what does not? 
 ## 2.   Need a list of all the files, and description of what each file is for. Decide where this is stored.
-* Battleship.csproj
-This is a Visual Studio .NET C# Project file extension. This file contains information about the files included in our Battleship project and assemblies used in it. This file will be automatically generated when we create
-* Battleship.sln
-This is a structure for organizing our Battleship project in Visual Studio. It contains the state information for projects in files and can add multiple projects inside one solution.
+1.  Battleship.csproj
+* This is a Visual Studio .NET C# Project file extension. This file contains information about the files included in our Battleship project and assemblies used in it. This file will be automatically generated when we create
+2.  Battleship.sln
+* This is a structure for organizing our Battleship project in Visual Studio. It contains the state information for projects in files and can add multiple projects inside one solution.
 * src/DeploymentController.cs
 
 * src/DiscoveryController.cs

@@ -9,53 +9,53 @@ This is a structure for organizing our Battleship project in Visual Studio. It c
 
 ### src/DiscoveryController.cs
 
-* src/EndingGameController.cs
+### src/EndingGameController.cs
 
-* src/GameController.cs
+### src/GameController.cs
 
-* src/GameLogic.cs
+### src/GameLogic.cs
 
-* src/GameResources.cs
+### src/GameResources.cs
 
-* src/GameState.cs
+### src/GameState.cs
 
-* src/HighScoreController.cs
+### src/HighScoreController.cs
 
-* src/MenuController.cs
+### src/MenuController.cs
 
-* src/UtilityFunctions.cs
+### src/UtilityFunctions.cs
 
-* src/Model/AIHardPlayer.cs
+### src/Model/AIHardPlayer.cs
 
-* src/Model/AIMediumPlayer.cs 
+### src/Model/AIMediumPlayer.cs 
 
-* src/Model/AIOption.cs
+### src/Model/AIOption.cs
 
-* src/Model/AIPlayer.cs
+### src/Model/AIPlayer.cs
 
-* src/Model/AttackResult.cs
+### src/Model/AttackResult.cs
 
-* src/Model/BattleShipsGame.cs
+### src/Model/BattleShipsGame.cs
 
-* src/Model/Direction.cs
+### src/Model/Direction.cs
 
-* src/Model/ISeaGrid.cs
+### src/Model/ISeaGrid.cs
 
-* src/Model/Player.cs
+### src/Model/Player.cs
 
-* src/Model/ResultOfAttack.cs
+### src/Model/ResultOfAttack.cs
 
-* src/Model/SeaGrid.cs
+### src/Model/SeaGrid.cs
 
-* src/Model/SeaGridAdapter.cs
+### src/Model/SeaGridAdapter.cs
 
-* src/Model/Ship.cs
+### src/Model/Ship.cs
 
-* src/Model/ShipName.cs
+### src/Model/ShipName.cs
 
-* src/Model/Tile.cs
+### src/Model/Tile.cs
 
-* src/Model/TileView.cs
+### src/Model/TileView.cs
 
 ## 3.  Are some files (code or resources) not being used or not needed?
 Create a list and share on wiki.

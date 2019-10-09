@@ -26,36 +26,36 @@ This is a structure for organizing our Battleship project in Visual Studio. It c
 ### src/UtilityFunctions.cs
 
 ### src/Model/AIHardPlayer.cs
-
+Create a Hard computer player.
 ### src/Model/AIMediumPlayer.cs 
-
+Create a Medium computer player.
 ### src/Model/AIOption.cs
-
+To set different AI levels.
 ### src/Model/AIPlayer.cs
-
+Create a normal computer player.
 ### src/Model/AttackResult.cs
-
+Gives the result after a shot has been made.
 ### src/Model/BattleShipsGame.cs
-
+Controls a big part of the game. It will add the two players to the game and make sure that both players ships are all deployed before starting the game. It also allows players to shoot and swap turns between player. It will also check if players are destroyed.
 ### src/Model/Direction.cs
-
+Change direction of the ship.
 ### src/Model/ISeaGrid.cs
-
+Defines the read only interface of a Grid. This allows each player to see and attack their opponents grid.
 ### src/Model/Player.cs
-
+Has its own _PlayerGrid, and can see an _EnemyGrid, it can also check if all ships are deployed and if all ships are detroyed. A Player can also attack.
 ### src/Model/ResultOfAttack.cs
-
+Result of an attack.
 ### src/Model/SeaGrid.cs
-
+A grid upon which the ships are deployed.
 ### src/Model/SeaGridAdapter.cs
-
+Allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile.
 ### src/Model/Ship.cs
-
+Has all the details about itself. For example the shipname, size, number of hits taken and the location. Its able to add tiles, remove, hits taken and if its deployed and destroyed.
 ### src/Model/ShipName.cs
-
+Name of all the ships.
 ### src/Model/Tile.cs
-
+Tile knows its location on the grid, if it is a ship and if it has been shot before.
 ### src/Model/TileView.cs
-
+The values that are visable for a given tile.
 ## 3.  Are some files (code or resources) not being used or not needed?
 Create a list and share on wiki.

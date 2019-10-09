@@ -6,25 +6,25 @@ This is a Visual Studio .NET C# Project file extension. This file contains infor
 ### Battleship.sln
 This is a structure for organizing our Battleship project in Visual Studio. It contains the state information for projects in files and can add multiple projects inside one solution.
 ### src/DeploymentController.cs
-
+Controls the players' actions during deployment phase.
 ### src/DiscoveryController.cs
-
+Handles battle phase.
 ### src/EndingGameController.cs
-
+Responsible for managing the interactions at the end of a game.
 ### src/GameController.cs
-
+Responsible for controlling the game, managing user input, and displaying the current state of the game.
 ### src/GameLogic.cs
-
+Main Program where every function is executed.
 ### src/GameResources.cs
-
+Contains game resources such as images, musics and etc.
 ### src/GameState.cs
-
+Represent the state of the Battleships game play. This is used to control the actions and view displayed to the player.
 ### src/HighScoreController.cs
-
+Controls displaying and collecting high score data.
 ### src/MenuController.cs
-
+Handles the drawing and user interactions from the menus in the game. These include the main menu, game menu and the settings menu.
 ### src/UtilityFunctions.cs
-
+Includes a number of utility methods for drawing and interacting with the Mouse.
 ### src/Model/AIHardPlayer.cs
 Create a Hard computer player.
 ### src/Model/AIMediumPlayer.cs 

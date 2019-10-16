@@ -1,15 +1,4 @@
 ![This is an image of Battleship](https://ubistatic19-a.akamaihd.net/ubicomstatic/en-us/global/search-thumbnail/battleship-ubicom-search-thumbnail_mobile_259475.jpg)
-# Need to find and list functional issues. What works the way it should and what does not? 
-### AIEasyPlayer.cs
-This file is missing from the project. Without this file, there will be no computer player that is set with easy difficulty.
-### Resources folder
-The entire resources folder is missing from GitHub.
-### DeploymentController.cs
-There is an issue where the UpDownButton cannot be selected or pressed.
-### DiscoveryControllers.cs
-There is an issue where the attack result message cannot be printed out on screen after the attack sequence.
-### GameController.cs
-The aisetting do not have AIEasyPlayer in it causing the game to not have easy ai computer player available.
 
 # Need a list of all the files, and description of what each file is for. Decide where this is stored.
 ### Battleship.csproj
@@ -68,6 +57,19 @@ Name of all the ships.
 Tile knows its location on the grid, if it is a ship and if it has been shot before.
 ### src/Model/TileView.cs
 The values that are visable for a given tile.
-## 3.  Are some files (code or resources) not being used or not needed?
+
+# Need to find and list functional issues. What works the way it should and what does not? 
+### AIEasyPlayer.cs
+This file is missing from the project. Without this file, there will be no computer player that is set with easy difficulty.
+### Resources folder
+The entire resources folder is missing from GitHub.
+### DeploymentController.cs
+There is an issue where the UpDownButton cannot be selected or pressed.
+### DiscoveryControllers.cs
+There is an issue where the attack result message cannot be printed out on screen after the attack sequence.
+### GameController.cs
+The aisetting do not have AIEasyPlayer in it causing the game to not have easy ai computer player available.
+
+## Are some files (code or resources) not being used or not needed?
 Using System.Data
 - This reference is not needed for the Project Battleship.

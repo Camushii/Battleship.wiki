@@ -76,6 +76,6 @@ This reference is not needed for the Project Battleship.
 
 # Missing features/improvements
 ### Color Change
-Most of the output messages color are changed from plain white to the Blue. This is to improve the visual design of the game.
+Most of the output messages color are changed from plain white to Blue. This is to improve the visual design of the game.
 ### Description for Score and Deployment Screen
-Added a description in Score screen and Ship deployment screen to let assist player on the additional function the game has to improve their gaming experience.
+Added a description in Score screen and Ship deployment screen to assist player on the additional function the game has to improve their gaming experience.

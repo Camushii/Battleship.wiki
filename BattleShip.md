@@ -58,4 +58,5 @@ Tile knows its location on the grid, if it is a ship and if it has been shot bef
 ### src/Model/TileView.cs
 The values that are visable for a given tile.
 ## 3.  Are some files (code or resources) not being used or not needed?
-Create a list and share on wiki.
+Using System.Data
+- This reference is not needed for the Project Battleship.

@@ -70,6 +70,12 @@ There is an issue where the attack result message cannot be printed out on scree
 ### GameController.cs
 The aisetting do not have AIEasyPlayer in it causing the game to not have easy ai computer player available.
 
-## Are some files (code or resources) not being used or not needed?
-Using System.Data
-- This reference is not needed for the Project Battleship.
+# Are some files (code or resources) not being used or not needed?
+### Using System.Data
+This reference is not needed for the Project Battleship.
+
+# Missing features/improvements
+### Color Change
+Most of the output messages color are changed from plain white to the Blue. This is to improve the visual design of the game.
+### Description for Score and Deployment Screen
+Added a description in Score screen and Ship deployment screen to let assist player on the additional function the game has to improve their gaming experience.

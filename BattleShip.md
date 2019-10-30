@@ -81,8 +81,8 @@ Most of the output messages color are changed from plain white to Blue. This is 
 Added a description in Score screen and Ship deployment screen to assist player on the additional function the game has to improve their gaming experience.
 ### Change Main Menu music
 Changed music to a more excited one 
-### Timer features
-Add a 7 second timer. If the player did not click anything within the 7 second, the player will skip a turn.
+### Change the ending result font colour
+Changed the colour of the "YOU WIN!" result message to blue. This is to make the game more consistent in terms of the visual design.
 
 # Fixed Bugs
 ### GameResources.cs

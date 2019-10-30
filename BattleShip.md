@@ -82,7 +82,7 @@ Added a description in Score screen and Ship deployment screen to assist player 
 ### Change Main Menu music
 Changed music to a more excited one 
 ### Change the ending result font colour
-Changed the colour of the "YOU WIN!" result message to blue. This is to make the game more consistent in terms of the visual design.
+Changed the colour of the "YOU WIN!" and "YOU LOSE!" result messages to blue. This is to make the game more consistent in terms of the visual design.
 
 # Fixed Bugs
 ### GameResources.cs

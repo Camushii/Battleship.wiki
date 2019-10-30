@@ -81,3 +81,7 @@ Most of the output messages color are changed from plain white to Blue. This is 
 Added a description in Score screen and Ship deployment screen to assist player on the additional function the game has to improve their gaming experience.
 ### Change Main Menu music
 Changed music to a more excited one 
+
+# Fixed Bugs
+### GameResources.cs
+Fixed bug where "winner" or "loser" message does not display after game.

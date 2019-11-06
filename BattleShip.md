@@ -83,6 +83,8 @@ Added a description in Score screen and Ship deployment screen to assist player 
 Changed music to a more excited one 
 ### Change the ending result font colour
 Changed the colour of the "YOU WIN!" and "YOU LOSE!" result messages to blue. This is to make the game more consistent in terms of the visual design.
+### Save new highscore
+Able to save a new highscore set by players
 
 # Fixed Bugs
 ### GameResources.cs

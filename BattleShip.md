@@ -85,6 +85,10 @@ Changed music to a more excited one
 Changed the colour of the "YOU WIN!" and "YOU LOSE!" result messages to blue. This is to make the game more consistent in terms of the visual design.
 ### Save new highscore
 Able to save a new highscore set by players
+### Exit game by pressing spacebar
+Exit game when spacebar is pressed
+### Add pause feature
+Able to pause game by pressing "p" 
 
 # Fixed Bugs
 ### GameResources.cs

@@ -94,18 +94,18 @@ Able to pause game by pressing "p"
 ### GameResources.cs
 Fixed bug where "winner" or "loser" message does not display after game.
 
-#New features
-###Time Constraint
+# New features
+### Time Constraint
 Time Constraint feature where players have to destroy the ai's ships at the given amount of time or else the player will lose.
-###Power up attacks
+### Power up attacks
 Power up attack feature where after each ships destroyed, the player will get a power up attack that can reveal up to three box to detect enemy ships.
-###Extra hard AI
+### Extra hard AI
 Extra hard ai player feature where the ai player is much harder than the original hard ai.
-###Increase font size
+### Increase font size
 Increase the font size of the in-game score board to improve the visibility of the score.
-###Pause game feature
+### Pause game feature
 Pause feature where the player is able to pause the game by clicking one button and resume the game by clicking the button again.
-###'Space' to exit
+### 'Space' to exit
 Player can press spacebar to exit the game.
-###Pause music feature
+### Pause music feature
 Pause feature where the player can pause the music in-game and resume it by pressing another key.
